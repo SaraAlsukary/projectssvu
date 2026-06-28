@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar for Sidebar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #334155;
+    /* slate-700 */
+    border-radius: 10px;
+}
+
+.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+    background: #475569;
+    /* slate-600 */
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.animated-bg {
+    /* يمكنك تغيير الألوان هنا لتناسب هويتك */
+    background: linear-gradient(-45deg, #acf9ff, hsl(216, 100%, 92%), #a4ffb3, #7499ff);
+    background-size: 400% 400%;
+    animation: gradientAnimation 5s ease infinite;
+}
